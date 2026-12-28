@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 329｜Yuru Thin Line: keeps the photo and draws one small, quiet emotional icon of its subject in the relaxed Japanese yuru style — a thin hand-drawn monoline that wobbles, pauses and stays a little clumsy, with a few simple colour patches and small shifts in proportion, recognisable without exact depiction. Very few soft, low-stimulus colours such as faded blue, misty green, warm white, light grey, soft brown or a single theme colour, like one mark on old paper; small, off-centre or gently floating in wide whitespace with very low information density, plus a short word, short line or tiny note like a private journal mark. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-329 or asks for a yuru-style minimal icon, wobbly line drawing or quiet emotional doodle mark from a photo.",
-  "short_description": "余裕细线：把照片主体用一根轻轻摇晃的细线画成一个安静、低刺激色的余裕小图标",
+  "short_description": "淡彩歪线小景·极简符号提炼·茶席怀纸：把照片主体用一根轻轻摇晃的细线画成一个安静、低刺激色的余裕小图标",
   "zh-CN": {
-    "name": "余裕细线",
+    "name": "淡彩歪线小景·极简符号提炼·茶席怀纸",
+    "old_name": "余裕细线",
+    "open": "笔尖轻点在微糙的纸面上，勾出一枚有点歪的淡色小符号。大片米白里，旁附着细小的手写字。",
+    "points": [
+      {
+        "title": "画不出的风还在吹",
+        "text": "草地野花那张，写着「在草地上，风记得。」一根长草穗朝右上弯了出去，几颗绿点悬在花茎外侧。草梗明明停在纸上，凭着这道弯弧和散开的小点，风倒还在吹。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "大白天的夜景楼",
+        "text": "夜景高楼那张，黑漆漆的夜空换成了米白纸。右上角还凭空多出一弯淡黄月牙，楼里亮着黄灯。纸底亮得像白天，楼和月亮却在过夜，两样凑一块儿挺逗。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "先做减法，把主体缩成小符号，四周留白。再用微晃的细单线去勾，留出歪斜，才不会滑成矢量图标。最后借原图极少量淡色轻涂，旁配手写小字就行。",
+    "trick_prompt": "把主体提炼为稚拙的极简小符号，置于大片米白留白中；用微晃的手绘单线勾勒，保留停顿与歪斜；从原图借极少量柔和淡色轻涂，旁配细小手写短注。",
+    "when": "随手拍的照片就能用：一枝荷花、一座塔吊、夜景高楼，或者雪地里的告示牌。",
     "tagline": "保留原照片，用一根轻轻摇晃的细线画出一个安静的余裕小图标。",
     "look": "照片保持原样，设计部分用日系“余裕”插画的方式，把主体画成一个简单、略带稚拙的小符号：一根细细的手绘单线，轻微摇晃、有停顿，不完全规则，像随手记下来的，配上一两块简单色块和一点比例变化。不求画得准，只求一看就想起原来的对象和情境。颜色很少、低刺激，比如褪色蓝、雾绿、暖白、浅灰、柔棕，或者只用一个主题色，像旧纸上的一笔记号。符号小，可以偏心、只露一部分或轻轻漂浮在大片空白里；旁边一个短词或一句短短的手账式小注。",
     "traits": ["余裕插画", "摇晃单线", "情绪图标", "低刺激色", "小主体留白"],
