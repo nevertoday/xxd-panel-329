@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 329｜Yuru Thin Line
+# XXD Panel 329｜Pale Wobbly Vignette · Minimal Symbol · Tea Ceremony Kaishi
 
 **Keeps your photo and draws one quiet, easygoing little icon in a thin line that gently wobbles.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A pen tip touches the slightly rough paper lightly, sketching a small, pale symbol that leans a little. Tiny handwritten words sit beside it in a broad field of off-white.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-01.png" alt="The wind still blows, though you can&#x27;t draw it"><br><strong>The wind still blows, though you can't draw it</strong><br>In the grassland wildflower image, the handwritten note says “在草地上，风记得。” (On the grass, the wind remembers.) One long grass seed head bends up and to the right. A few green dots float outside the flower stems. The stems are quite still on the paper, but that curved line and those scattered dots make it feel as if the wind is still blowing.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-02.png" alt="Night buildings in broad daylight"><br><strong>Night buildings in broad daylight</strong><br>In the night skyline image, the pitch-black sky has become off-white paper. A pale yellow crescent moon has appeared out of nowhere in the upper right, and yellow lights glow in the buildings. The paper is bright as day, while the buildings and moon belong to the night. Put the two together, and it's a funny little mismatch.</td>
+  </tr>
+</table>
+
+**Steal this trick:** First, simplify: reduce the subject to a small symbol and leave plenty of space around it. Then sketch it in a fine, slightly wobbly monoline, keeping the tilt so it doesn't turn into a vector icon. Finally, borrow just a little of the original photo's pale colour for a light wash, and add a tiny handwritten note beside it.
+
+Copy this line:
+
+> Reduce the subject to a naïve, minimal little symbol, set in a broad field of off-white negative space; sketch it with a slightly wobbly, hand-drawn monoline, keeping the pauses and tilt; borrow just a little soft, pale colour from the original photo for a light wash, with a tiny handwritten note beside it.
+
+**When to use it:** It works with any quick photo: a single lotus, a tower crane, high-rises at night, or a notice board in the snow.
+
+**Formerly:** Yuru Thin Line<br>**Keywords:** Yuru illustration · Wobbly monoline · Emotional icon · Low-key colour · Small subject, wide space
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 329 prompt.
 
-- **What it looks like:** The photo stays as it is. In the relaxed Japanese yuru illustration manner, the design draws the subject as a simple, slightly awkward small symbol: one thin hand-drawn line that wobbles a little, pauses and is not quite regular, as if jotted down, with one or two simple colour patches and a small shift in proportion. It does not try to be accurate, only to bring back the original subject and moment at a glance. Colours are few and low-key, such as faded blue, misty green, warm white, light grey and soft brown, or a single theme colour, like one mark on old paper. The symbol is small and may sit off-centre, show only in part or float gently in wide empty space, with a short word or one short journal-style line beside it.
-- **Keywords:** Yuru illustration · Wobbly monoline · Emotional icon · Low-key colour · Small subject, wide space
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

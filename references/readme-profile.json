@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 329｜Yuru Thin Line: keeps the photo and draws one small, quiet emotional icon of its subject in the relaxed Japanese yuru style — a thin hand-drawn monoline that wobbles, pauses and stays a little clumsy, with a few simple colour patches and small shifts in proportion, recognisable without exact depiction. Very few soft, low-stimulus colours such as faded blue, misty green, warm white, light grey, soft brown or a single theme colour, like one mark on old paper; small, off-centre or gently floating in wide whitespace with very low information density, plus a short word, short line or tiny note like a private journal mark. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-329 or asks for a yuru-style minimal icon, wobbly line drawing or quiet emotional doodle mark from a photo.",
+  "skill_description": "XXD Panel 329｜Pale Wobbly Vignette · Minimal Symbol · Tea Ceremony Kaishi: keeps the photo and draws one small, quiet emotional icon of its subject in the relaxed Japanese yuru style — a thin hand-drawn monoline that wobbles, pauses and stays a little clumsy, with a few simple colour patches and small shifts in proportion, recognisable without exact depiction. Very few soft, low-stimulus colours such as faded blue, misty green, warm white, light grey, soft brown or a single theme colour, like one mark on old paper; small, off-centre or gently floating in wide whitespace with very low information density, plus a short word, short line or tiny note like a private journal mark. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-329 or asks for a yuru-style minimal icon, wobbly line drawing or quiet emotional doodle mark from a photo. Formerly Yuru Thin Line.",
   "short_description": "淡彩歪线小景·极简符号提炼·茶席怀纸：把照片主体用一根轻轻摇晃的细线画成一个安静、低刺激色的余裕小图标",
   "zh-CN": {
     "name": "淡彩歪线小景·极简符号提炼·茶席怀纸",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Yuru Thin Line",
+    "name": "Pale Wobbly Vignette · Minimal Symbol · Tea Ceremony Kaishi",
+    "old_name": "Yuru Thin Line",
+    "open": "A pen tip touches the slightly rough paper lightly, sketching a small, pale symbol that leans a little. Tiny handwritten words sit beside it in a broad field of off-white.",
+    "points": [
+      {
+        "title": "The wind still blows, though you can't draw it",
+        "text": "In the grassland wildflower image, the handwritten note says “在草地上，风记得。” (On the grass, the wind remembers.) One long grass seed head bends up and to the right. A few green dots float outside the flower stems. The stems are quite still on the paper, but that curved line and those scattered dots make it feel as if the wind is still blowing.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "Night buildings in broad daylight",
+        "text": "In the night skyline image, the pitch-black sky has become off-white paper. A pale yellow crescent moon has appeared out of nowhere in the upper right, and yellow lights glow in the buildings. The paper is bright as day, while the buildings and moon belong to the night. Put the two together, and it's a funny little mismatch.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "First, simplify: reduce the subject to a small symbol and leave plenty of space around it. Then sketch it in a fine, slightly wobbly monoline, keeping the tilt so it doesn't turn into a vector icon. Finally, borrow just a little of the original photo's pale colour for a light wash, and add a tiny handwritten note beside it.",
+    "trick_prompt": "Reduce the subject to a naïve, minimal little symbol, set in a broad field of off-white negative space; sketch it with a slightly wobbly, hand-drawn monoline, keeping the pauses and tilt; borrow just a little soft, pale colour from the original photo for a light wash, with a tiny handwritten note beside it.",
+    "when": "It works with any quick photo: a single lotus, a tower crane, high-rises at night, or a notice board in the snow.",
     "tagline": "Keeps your photo and draws one quiet, easygoing little icon in a thin line that gently wobbles.",
     "look": "The photo stays as it is. In the relaxed Japanese yuru illustration manner, the design draws the subject as a simple, slightly awkward small symbol: one thin hand-drawn line that wobbles a little, pauses and is not quite regular, as if jotted down, with one or two simple colour patches and a small shift in proportion. It does not try to be accurate, only to bring back the original subject and moment at a glance. Colours are few and low-key, such as faded blue, misty green, warm white, light grey and soft brown, or a single theme colour, like one mark on old paper. The symbol is small and may sit off-centre, show only in part or float gently in wide empty space, with a short word or one short journal-style line beside it.",
     "traits": ["Yuru illustration", "Wobbly monoline", "Emotional icon", "Low-key colour", "Small subject, wide space"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "ゆるい細線",
-    "tagline": "写真はそのままに、少し揺れる細い線で、静かでゆるい小さなアイコンを描きます。",
+    "name": "淡彩のゆがみ線小景・ミニマルな記号化・茶席の懐紙",
+    "old_name": "ゆるい細線",
+    "open": "少しざらついた紙に、筆先でそっと描かれた、ゆがみのある淡い色の小さな記号。広い生成り色の余白に、小さな手書き文字が添えられています。",
+    "points": [
+      {
+        "title": "描けない風がまだ吹く",
+        "text": "草地の野花の絵には、「在草地上，风记得。」（草原で、風は覚えている。）とあります。長い草穂が右上へ弧を描き、花茎の外側には小さな緑の点がいくつか浮かんでいます。草の茎は紙の上で止まっているのに、この弧と散らばる点のおかげで、風がまだ吹いているようです。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "真昼の夜景ビル",
+        "text": "夜景の高層ビルの絵では、真っ黒な夜空が生成り色の紙に置き換わっています。右上には淡い黄色の三日月がひとつ加わり、ビルの窓には黄色い灯りがともっています。紙の地色は昼のように明るいのに、ビルと月は夜の中にあり、その取り合わせがちょっとおかしいです。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "まず要素を削り、主役を小さな記号にして、まわりに余白を残します。次に、少し揺れる細い1本線で描き、ゆがみを残すと、ベクターのアイコンのようになりません。最後に元の写真からごく少量の淡い色を借りて軽く塗り、小さな手書き文字を添えます。",
+    "trick_prompt": "主役を素朴でミニマルな小さな記号にまとめ、広い生成り色の余白に置く。少し揺れる手描きの1本線で描き、描くときの間やゆがみを残す。元の写真からごく少量のやわらかな淡色を借りて軽く塗り、細かな手書きの短い注釈を添える。",
+    "when": "何気なく撮った写真にも使えます。蓮の花が1輪、タワークレーンが1基、夜景の高層ビル、雪の中の掲示板などです。",
+    "tagline": "元の写真はそのままに、少し揺れる細い線で、静かなゆとりを感じる小さなアイコンを描きます。",
     "look": "写真はそのまま残し、デザイン側は日本の「ゆるい」イラストのように、主役をシンプルで少し不器用な小さな記号にします。細い手描きの一本線は少し揺れ、途中で止まり、整いきらず、さっとメモしたようです。そこに簡単な色面を一、二か所と、ちょっとした比率の変化を加えます。正確さは求めず、ひと目で元の対象と状況を思い出せることを大切にします。色はごく少なく刺激が弱く、褪せた青、霧のような緑、温かな白、薄いグレー、柔らかな茶、あるいはテーマの一色だけで、古い紙に残した一筆のようです。記号は小さく、中心を外したり、一部だけ見せたり、広い余白にふわりと浮かべたりし、横に短い一語か手帳のような短い一行を添えます。",
-    "traits": ["ゆるいイラスト", "揺れる一本線", "気持ちのアイコン", "刺激の少ない色", "小さな主役と余白"],
+    "traits": ["ゆるいイラスト", "揺れる1本線", "感情を表すアイコン", "刺激を抑えた色", "小さな主役と広い余白"],
     "good": [
       "静かで少しとぼけた日常のひとこま：あくびする猫、日なたぼっこする人、雨の日の傘",
       "気持ちのにじむ小さな場面：バス待ち、温かいお茶、窓辺でぼんやり",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "느긋한 가는 선",
-    "tagline": "원래 사진은 그대로 두고, 살짝 흔들리는 가는 선으로 조용하고 느긋한 작은 아이콘을 그립니다.",
+    "name": "옅은 색 비뚤선 풍경 · 기호적 단순화 · 다도용 회지",
+    "old_name": "느긋한 가는 선",
+    "open": "살짝 거친 종이 위에 조금 비뚤어진 옅은 색 기호 하나가 그려져 있어요. 넓은 미색 여백 한쪽에 아주 작은 손글씨가 곁들여져 있어요.",
+    "points": [
+      {
+        "title": "그릴 수 없는 바람은 계속 불어요",
+        "text": "풀밭 야생화 그림에는 '在草地上，风记得。'(풀밭에서, 바람은 기억해요.)라고 적혀 있어요. 긴 풀 이삭 하나가 오른쪽 위로 휘어 나가고, 초록 점 몇 개가 꽃줄기 바깥에 떠 있어요. 풀잎 줄기는 종이 위에서 멈췄지만, 이 굽은 선과 흩어진 작은 점 덕분에 바람은 계속 불어요.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "대낮처럼 밝은 종이, 밤 풍경",
+        "text": "야경 고층 건물 그림에서는 새까만 밤하늘이 미색 종이로 바뀌었어요. 오른쪽 위에는 연노란 초승달도 하나 더 생겼고, 건물 안에는 노란 불빛이 켜져 있어요. 종이 바탕은 대낮처럼 밝은데 건물과 달은 밤 풍경 속에 있으니, 둘이 한데 모인 모습이 꽤 익살스러워요.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "먼저 덜어내고, 주인공을 작은 기호 하나로 줄인 뒤 주변을 비워 둬요. 조금 흔들리는 가는 단선으로 윤곽을 그리고, 비뚤어진 느낌을 남겨야 벡터 아이콘처럼 반듯해지지 않아요. 마지막으로 원본 사진에서 아주 조금 가져온 부드럽고 옅은 색을 가볍게 칠하고, 옆에 작은 손글씨를 붙이면 돼요.",
+    "trick_prompt": "주인공을 소박한 미니멀 기호 하나로 단순화해 넓은 미색 여백 안에 배치하기; 조금 흔들리는 손그림 단선으로 윤곽을 그리고, 멈춘 자국과 비뚤어진 느낌 남기기; 원본 사진에서 부드럽고 옅은 색을 아주 조금 가져와 가볍게 칠하고, 옆에 작고 짧은 손글씨 메모 붙이기",
+    "when": "휴대폰으로 툭 찍은 사진이면 뭐든 쓸 수 있어요. 연꽃 한 송이, 타워크레인 한 대, 밤 풍경 속 고층 건물, 눈밭의 안내판도 좋아요.",
+    "tagline": "원본 사진은 그대로 살리고, 살짝 흔들리는 가는 선으로 여유롭고 조용한 작은 아이콘을 그려요.",
     "look": "사진은 그대로 두고, 디자인 쪽은 일본의 '유루' 일러스트처럼 주인공을 단순하고 조금 서툰 작은 기호로 만듭니다. 가는 손그림 단선은 살짝 흔들리고 중간에 멈추며 완전히 고르지 않아 대충 적어 둔 메모 같고, 여기에 단순한 색면 한두 개와 약간의 비율 변화를 더합니다. 정확함보다는 한눈에 원래 대상과 상황이 떠오르는 것을 중요하게 여깁니다. 색은 아주 적고 자극이 약해 바랜 파랑, 안개 낀 초록, 따뜻한 흰색, 연회색, 부드러운 갈색, 혹은 주제색 하나만 써서 옛 종이에 남긴 한 획 같습니다. 기호는 작게, 가운데를 벗어나거나 일부만 보이거나 넓은 여백에 가볍게 떠 있게 두고, 곁에 짧은 단어나 다이어리 같은 짧은 한 줄을 붙입니다.",
-    "traits": ["유루 일러스트", "흔들리는 단선", "감정 아이콘", "저자극 색", "작은 주인공과 여백"],
+    "traits": ["여유로운 일러스트", "흔들리는 단선", "감정 아이콘", "자극이 적은 색", "작은 주인공과 넓은 여백"],
     "good": [
       "조용하고 살짝 엉뚱한 일상의 순간: 하품하는 고양이, 햇볕 쬐는 사람, 비 오는 날의 우산",
       "감정이 묻어나는 작은 장면: 버스 기다리기, 따뜻한 차 마시기, 창가에서 멍하니 있기",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "خط رفيع مسترخٍ",
-    "tagline": "يحتفظ بصورتك ويرسم أيقونة صغيرة هادئة مسترخية بخط رفيع يتمايل برفق.",
+    "name": "مشهد باهت بخطوط مائلة · اختزال رمزي · ورق كايشي لمراسم الشاي",
+    "old_name": "خط رفيع مسترخٍ",
+    "open": "تلمس سنّ القلم ورقاً خشن الملمس قليلاً، فترسم رمزاً صغيراً بلون باهت ومائل بعض الشيء. وعلى مساحة واسعة بلون عاجي، تظهر إلى جانبه كلمات صغيرة بخط اليد.",
+    "points": [
+      {
+        "title": "الريح تواصل هبوبها رغم غيابها عن الرسم",
+        "text": "في صورة الأزهار البرية في المرعى، كُتبت عبارة «在草地上，风记得。» (على العشب، تتذكّر الريح). تنحني سنبلة عشب طويلة نحو أعلى اليمين، وتطفو بضع نقاط خضراء خارج سيقان الزهور. مع أن السيقان ساكنة على سطح الورق، يوحي هذا القوس والنقاط المتناثرة بأن الريح ما زالت تهبّ.",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "مبانٍ ليلية في وضح النهار",
+        "text": "في صورة المباني ليلاً، استُبدلت السماء الليلية السوداء بورق عاجي. وظهر من لا شيء هلال أصفر باهت في الزاوية العليا اليمنى، فيما تضيء نوافذ المباني بمصابيح صفراء. خلفية الورق مضيئة كأنها نهار، لكن المباني والقمر يوحيان بالليل؛ واجتماعهما طريف.",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "ابدأ بالحذف: اختزل العنصر الرئيسي إلى رمز صغير واترك حوله مساحة فارغة. ثم ارسمه بخط واحد رفيع ومتذبذب قليلاً؛ فالميلان يمنع الخط من التحول إلى أيقونة متجهية. أخيراً، استعر من الصورة الأصلية مقداراً ضئيلاً من الألوان الباهتة وضعه بخفة، وأضف إلى جانبه كلمات صغيرة بخط اليد.",
+    "trick_prompt": "اختزل العنصر الرئيسي إلى رمز مصغّر وبسيط بطابع طفولي غير متقن، وضعه وسط مساحة واسعة بلون عاجي؛ ارسمه بخط مفرد مرسوم باليد ومتذبذب قليلاً، مع الإبقاء على التوقفات والميلان؛ استعر من الصورة الأصلية مقداراً ضئيلاً من الألوان الناعمة والباهتة لتلوينه بخفّة، وأضف ملاحظة وجيزة بخط اليد إلى جانبه.",
+    "when": "يناسب ذلك الصور الملتقطة على عجل: زهرة لوتس، أو رافعة برجية، أو مبانٍ شاهقة مضاءة ليلاً، أو لافتة في الثلج.",
+    "tagline": "يحتفظ بالصورة الأصلية ويرسم أيقونة صغيرة هادئة ذات مساحة رحبة بخط رفيع يتمايل برفق.",
     "look": "تبقى الصورة كما هي، وعلى طريقة رسوم «يورو» اليابانية المسترخية يرسم التصميم العنصر رمزاً صغيراً بسيطاً فيه شيء من الارتباك: خط يدوي رفيع واحد يتمايل قليلاً ويتوقف وليس منتظماً تماماً، كأنه دُوِّن على عجل، مع بقعة أو بقعتين لونيتين بسيطتين وتغيير طفيف في النِّسب. لا يسعى إلى الدقة، بل إلى أن يستعيد الناظر العنصر الأصلي واللحظة من نظرة واحدة. الألوان قليلة هادئة، مثل الأزرق الباهت والأخضر الضبابي والأبيض الدافئ والرمادي الفاتح والبني الناعم، أو لون واحد للموضوع، كأثر قلم على ورق قديم. الرمز صغير، قد يبتعد عن المركز أو يظهر جزء منه فقط أو يطفو برفق في فراغ واسع، وبجانبه كلمة قصيرة أو سطر قصير كملاحظة في دفتر يوميات.",
-    "traits": ["رسوم يورو", "خط واحد متمايل", "أيقونة وجدانية", "ألوان هادئة", "عنصر صغير وفراغ واسع"],
+    "traits": ["رسوم توضيحية ذات مساحات رحبة", "خط أحادي متمايل", "أيقونة تعبّر عن حالة مزاجية", "ألوان هادئة منخفضة التحفيز", "مساحة فارغة حول عنصر صغير"],
     "good": [
       "لحظات يومية هادئة فيها طرافة خفيفة: قطة تتثاءب، شخص يستلقي في الشمس، مظلة في يوم ماطر",
       "مشاهد صغيرة فيها إحساس: انتظار الحافلة، احتساء شاي ساخن، السرحان قرب النافذة",
